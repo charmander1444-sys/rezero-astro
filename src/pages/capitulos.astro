@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+import Glass from "../components/ui/Glass.astro";
+import Buscador from "../components/ui/Buscador.astro";
+import DatosJson from "../components/ui/DatosJson.astro";
+import { listarCapitulos } from "../lib/content";
+---
+<Base titulo="Capítulos - Re:Zero" hero="Capitulos">
+  <Buscador placeholder="🔎 Buscar capítulo..." />
+  <Glass class="overflow-x-auto p-3">
+    <table class="w-full text-left">
+      <thead class="bg-cyan-100 text-black"><tr>{["Nombre", "Volumen", "Arco", "Tipo", "Acción"].map((t) => <th class="p-2">{t}</th>)}</tr></thead>
+      <tbody id="filas"></tbody>
+    </table>
+  </Glass>
+  <nav id="paginas" class="mt-4 flex flex-wrap justify-center"></nav>
+  <template id="fila">
+    <tr class="border-b border-white/10 hover:bg-primary/10"><td class="p-2"></td><td class="p-2"></td><td class="p-2"></td><td class="p-2"></td><td class="p-2"><a class="rounded bg-cyan-400 px-3 py-1 text-sm text-black">Ver</a></td></tr>
+  </template>
+  <DatosJson id="datos" datos={listarCapitulos()} />
+</Base>
+<script>
+  import { leerDatos, listado } from "../scripts/listado";
+  type Capitulo = Record<"nombre" | "volumen" | "arco" | "tipo" | "url" | "busqueda", string>;
+  const plantilla = document.querySelector<HTMLTemplateElement>("#fila")!.content.firstElementChild!;
+
+  listado<Capitulo>({
+    items: leerDatos("datos"),
+    porPagina: 15,
+    buscador: document.querySelector("#buscador")!,
+    destino: document.querySelector("#filas")!,
+    nav: document.querySelector("#paginas")!,
+    coincide: (busqueda, texto) => busqueda.includes(texto),
+    render: (c) => {
+      const fila = plantilla.cloneNode(true) as HTMLTableRowElement;
+      [c.nombre, c.volumen, c.arco, c.tipo].forEach((valor, i) => (fila.cells[i].textContent = valor));
+      fila.querySelector("a")!.href = c.url;
+      return fila;
+    },
+  });
+</script>

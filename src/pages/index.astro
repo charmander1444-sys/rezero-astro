@@ -1,0 +1,23 @@
+---
+import Base from "../layouts/Base.astro";
+import Glass from "../components/ui/Glass.astro";
+import Creditos from "../components/home/Creditos.astro";
+import Ficha from "../components/home/Ficha.astro";
+import Portadas from "../components/home/Portadas.astro";
+---
+<Base titulo="Re:Zero - Inicio" hero="Re:Zero kara Hajimeru Isekai Seikatsu">
+  <Fragment slot="head">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <script is:inline src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script is:inline>window.Telegram?.WebApp.ready();</script>
+  </Fragment>
+  <Creditos />
+  <div class="my-10 grid gap-6 md:grid-cols-2">
+    <Ficha titulo="Información General" datos={[["Autor", "Tappei Nagatsuki"], ["Ilustrador", "Shinichirou Otsuka"], ["Publicación", "2014"], ["Género", "Isekai, Fantasía, Drama, Psicológico"]]} />
+    <Ficha titulo="Datos Actuales" datos={[["Arcos actuales", "9"], ["Capítulos (novela)", "—"], ["Temporadas anime", "3"]]} />
+  </div>
+  <Glass class="p-4 sm:p-6">
+    <h2 class="mb-6 text-center text-3xl text-primary">Contenido de Re:Zero</h2>
+    <Portadas />
+  </Glass>
+</Base>

@@ -1,0 +1,20 @@
+---
+import Miniatura from "../ui/Miniatura.astro";
+import { urls } from "../../lib/content";
+import type { Arco } from "../../types/content";
+interface Props { arco: Arco }
+const { arco } = Astro.props;
+const bloques = [
+  { titulo: "Ilustraciones del arco", color: "text-cyan-400", fotos: urls(arco.imagenes) },
+  ...(arco.volumenes_detalle ?? []).map((v) => ({ titulo: `Ilustraciones ${v.volumen}`, color: "text-yellow-400", fotos: urls(v.imagenes) })),
+].filter((b) => b.fotos.length);
+---
+<section>
+  <h2 class="mb-3 text-2xl text-primary">🖼 Galería</h2>
+  {bloques.map((b) => (
+    <Fragment>
+      <h3 class:list={["mt-6 mb-3 text-xl", b.color]}>{b.titulo}</h3>
+      <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4">{b.fotos.map((src) => <Miniatura src={src} />)}</div>
+    </Fragment>
+  ))}
+</section>

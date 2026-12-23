@@ -1,0 +1,27 @@
+---
+interface Props { imagenes: string[]; alt: string }
+const { imagenes, alt } = Astro.props;
+const flecha = "absolute top-1/2 -translate-y-1/2 cursor-pointer rounded-full bg-black/50 px-3 py-1 text-2xl";
+---
+<div class="relative h-full bg-black" data-carrusel>
+  <div class="flex h-full snap-x snap-mandatory overflow-x-auto [scrollbar-width:none]">
+    {imagenes.map((src) => <img src={src} alt={alt} loading="lazy" class="w-full shrink-0 snap-start object-contain sm:object-cover" />)}
+  </div>
+  {imagenes.length > 1 && <>
+    <button type="button" data-paso="-1" class:list={[flecha, "left-2"]} aria-label="Anterior">‹</button>
+    <button type="button" data-paso="1" class:list={[flecha, "right-2"]} aria-label="Siguiente">›</button>
+  </>}
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>("[data-carrusel]").forEach((carrusel) => {
+    const pista = carrusel.firstElementChild as HTMLElement;
+    const total = pista.children.length;
+    if (total < 2) return;
+    const mover = (paso: number) => {
+      const i = (Math.round(pista.scrollLeft / pista.clientWidth) + paso + total) % total;
+      pista.scrollTo({ left: i * pista.clientWidth, behavior: "smooth" });
+    };
+    carrusel.querySelectorAll<HTMLElement>("[data-paso]").forEach((b) => b.addEventListener("click", () => mover(Number(b.dataset.paso))));
+    setInterval(() => mover(1), 1800);
+  });
+</script>

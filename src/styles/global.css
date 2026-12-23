@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #66fcf1;
+  --color-accent: #45a29e;
+  --color-bg: #0b0c10;
+  --color-card: #1f2833;
+  --color-muted: #c5c6c7;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+}

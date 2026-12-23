@@ -1,0 +1,17 @@
+---
+const enlaces = [["/", "Inicio"], ["/arcos", "Arcos"], ["/capitulos", "Capítulos"], ["/galeria", "Galería"]];
+const actual = Astro.url.pathname.replace(/(.)\/$/, "$1");
+---
+<nav class="fixed inset-x-0 top-0 z-40 bg-black/95 shadow-lg backdrop-blur">
+  <div class="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
+    <a href="/" class="text-xl font-bold text-primary">Re:Zero</a>
+    <button type="button" popovertarget="menu" class="cursor-pointer text-2xl lg:hidden" aria-label="Abrir menú">☰</button>
+    <ul class="hidden gap-6 lg:flex">
+      {enlaces.map(([href, texto]) => <li><a href={href} class:list={["transition hover:text-primary", actual === href && "text-primary"]}>{texto}</a></li>)}
+    </ul>
+  </div>
+</nav>
+<div id="menu" popover class="inset-y-0 left-0 m-0 h-full w-64 border-0 bg-bg pt-16 text-white shadow-2xl">
+  <button type="button" popovertarget="menu" popovertargetaction="hide" class="absolute top-2 right-5 cursor-pointer text-4xl text-primary" aria-label="Cerrar menú">×</button>
+  {enlaces.map(([href, texto]) => <a href={href} class:list={["block px-6 py-3 text-lg text-primary transition-all hover:bg-card hover:pl-8", actual === href && "bg-card"]}>{texto}</a>)}
+</div>

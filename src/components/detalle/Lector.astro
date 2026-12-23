@@ -1,0 +1,56 @@
+---
+import type { Arco } from "../../types/content";
+interface Props { arco: Arco }
+const { arco } = Astro.props;
+const esWebNovel = arco.tipo === "web_novel";
+const LIMITE = 15;
+---
+<section class="mb-10">
+  <h2 class="mb-3 text-2xl text-primary">📖 Leer Novela</h2>
+  <div class="flex flex-wrap items-start gap-4">
+    {arco.volumenes_detalle?.map((v) => {
+      const capitulos = v.capitulos ?? [];
+      const restantes = capitulos.length - LIMITE;
+      const limitar = esWebNovel && restantes > 0;
+      return (
+        <div class="flex min-w-60 flex-1 flex-col rounded-2xl border border-white/10 bg-white/5 p-4">
+          <h3 class="text-xl text-yellow-400">{v.volumen} {esWebNovel && `(${capitulos.length} caps)`}</h3>
+          <ul class="mt-2 text-sm leading-relaxed">
+            {(limitar ? capitulos.slice(0, LIMITE) : capitulos).map((c) => <li class="border-b border-white/5">— {c}</li>)}
+          </ul>
+          {limitar && (
+            <details class="group mt-2 flex flex-col">
+              <summary class="cursor-pointer list-none rounded border border-primary py-1 text-center text-sm text-primary hover:bg-primary hover:text-black"><span class="group-open:hidden">Ver todos ({restantes}) ▼</span><span class="hidden group-open:inline">Ocultar capítulos ▲</span></summary>
+              <ul class="mt-2 text-sm leading-relaxed">{capitulos.slice(LIMITE).map((c) => <li class="border-b border-white/5">— {c}</li>)}</ul>
+            </details>
+          )}
+          {v.driveId && <button type="button" data-pdf={v.driveId} class="mt-3 cursor-pointer rounded-lg bg-primary py-2 font-bold text-bg transition hover:-translate-y-0.5">📄 Leer volumen</button>}
+        </div>
+      );
+    })}
+  </div>
+  <div id="visorPDF" class="mt-6 hidden">
+    <div class="mb-3 flex justify-end gap-3 text-sm">
+      <a target="_blank" rel="noopener" class="rounded border border-primary px-3 py-1 text-primary">Abrir en Drive</a>
+      <button type="button" class="cursor-pointer rounded border border-red-500 px-3 py-1 text-red-400">Cerrar visor</button>
+    </div>
+    <iframe title="Lector PDF" allowfullscreen class="h-[80vh] w-full rounded-xl bg-black"></iframe>
+  </div>
+</section>
+<script>
+  const visor = document.querySelector<HTMLElement>("#visorPDF")!;
+  const marco = visor.querySelector("iframe")!;
+  document.querySelectorAll<HTMLElement>("[data-pdf]").forEach((boton) =>
+    boton.addEventListener("click", () => {
+      const base = `https://drive.google.com/file/d/${boton.dataset.pdf}`;
+      marco.src = `${base}/preview`;
+      visor.querySelector("a")!.href = `${base}/view`;
+      visor.classList.remove("hidden");
+      visor.scrollIntoView({ behavior: "smooth" });
+    }),
+  );
+  visor.querySelector("button")!.addEventListener("click", () => {
+    visor.classList.add("hidden");
+    marco.removeAttribute("src");
+  });
+</script>

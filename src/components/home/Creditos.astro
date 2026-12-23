@@ -1,0 +1,22 @@
+---
+import Glass from "../ui/Glass.astro";
+import { creditos } from "../../data/creditos";
+---
+<Glass class="p-4 sm:p-6">
+  <h2 class="mb-4 text-center text-2xl text-yellow-400">CRÉDITOS</h2>
+  <p class="text-center text-sm italic">Un agradecimiento especial a las personas que permitieron el uso de su contenido (PDF, RECOPILACIONES, ETC).</p>
+  <div class="mt-6 grid grid-cols-2 gap-6 text-center md:grid-cols-4">
+    {creditos.map((c) => (
+      <div>
+        <img src={c.foto} alt={`Foto ${c.nombre}`} width="120" height="120" class:list={["mx-auto mb-3 size-30 rounded-full border-4 object-cover", c.borde]} />
+        <h3 class="text-lg">{c.nombre}</h3>
+        <p class="text-sm font-bold text-primary">{c.rol}</p>
+        <div class="mt-3 flex justify-center gap-2">
+          {c.redes.map((r) => (
+            <a href={r.url} target="_blank" rel="noopener" title={r.titulo} class:list={["inline-grid size-10 place-items-center rounded-full transition hover:-translate-y-1", r.color]}><i class:list={["fa-brands", r.icono]}></i></a>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</Glass>

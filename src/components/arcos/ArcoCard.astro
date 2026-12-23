@@ -1,0 +1,29 @@
+---
+import Carrusel from "./Carrusel.astro";
+import { rutaDetalle, urls } from "../../lib/content";
+import type { Arco } from "../../types/content";
+interface Props { arco: Arco }
+const { arco } = Astro.props;
+---
+<article class="flex flex-col overflow-hidden rounded-2xl bg-linear-145 from-card to-[#161d26] shadow-xl transition hover:-translate-y-1 hover:shadow-[0_0_25px_rgba(102,252,241,.35)] sm:flex-row lg:min-h-105">
+  <div class="h-96 shrink-0 sm:h-auto sm:w-64 lg:w-85"><div class="relative size-full"><div class="absolute inset-0"><Carrusel imagenes={urls(arco.imagenes)} alt={arco.nombre} /></div></div></div>
+  <div class="flex min-w-0 flex-1 flex-col gap-2 p-4 lg:p-6">
+    <h2 class="font-bold text-primary lg:text-xl">{arco.nombre}</h2>
+    <p class="text-muted">{arco.titulo}</p>
+    <div class="max-h-64 space-y-2 overflow-y-auto pr-1 [scrollbar-color:var(--color-primary)_transparent] [scrollbar-width:thin]">
+      {arco.volumenes_detalle?.map((v) => (
+        <div class="rounded-xl bg-white/5 p-3">
+          <h3 class="text-sm text-primary lg:text-base">{v.volumen}</h3>
+          <ul class="list-disc pl-4 text-sm text-muted">{v.capitulos?.map((c) => <li>{c}</li>)}</ul>
+        </div>
+      ))}
+    </div>
+    {!!arco.scans?.length && (
+      <div class="mt-2 flex flex-wrap items-center gap-2 text-xs">
+        <span class="text-muted">Scans:</span>
+        {arco.scans.map((s) => <a href={s.link} target="_blank" rel="noopener" class="rounded-full bg-primary/10 px-3 py-1 font-semibold text-primary transition hover:bg-primary hover:text-black">{s.nombre}</a>)}
+      </div>
+    )}
+    <a href={rutaDetalle(arco)} class="mt-auto self-start rounded-full bg-primary px-6 py-2 font-semibold text-black transition hover:bg-accent">📖 Ver Detalles</a>
+  </div>
+</article>

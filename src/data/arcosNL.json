@@ -1,0 +1,777 @@
+[
+  {
+    "id": 1,
+    "tipo": "novela_ligera",
+    "nombre": "Arco 1",
+    "titulo": "El Tumultuoso Primer Día",
+    "imagenes": [
+      {
+        "src": "https://cdn.imgchest.com/files/57362be9d8d9.webp",
+        "tags": ["emilia","puck","portada"]
+      }
+    ],
+    "volumenes": "Volumen 1",
+    "scans": [
+      {
+        "nombre": "Einherjar Project",
+        "link": "#"
+      },
+      {
+        "nombre": "Traducciones Ferindrad",
+        "link": "#"
+      }
+    ],
+    "volumenes_detalle": [
+      {
+        "volumen": "Volumen 1",
+        "driveId": "1H_6GQCjhwcfq_h-t5KWrtVNUQ4ys8PeZ",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/c267235d2f9d.webp"],
+            "tags": ["emilia","portada"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/364bb06d07bc.webp", "https://cdn.imgchest.com/files/4c2a7a5a27cc.webp", "https://cdn.imgchest.com/files/0ba1d3da5344.webp", "https://cdn.imgchest.com/files/bd527ed13f1d.webp"],
+            "tags": ["emilia","puck"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/1f31e64269c6.webp"],
+            "tags": ["emilia","puck","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/97bbbe09285c.webp"],
+            "tags": ["emilia","puck","subaru natsuki","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e058b4b2b576.webp"],
+            "tags": ["elsa granhiert","kadomon Risch","felt","rom","reinhard van astrea","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ef31fc80a750.webp"],
+            "tags": ["felt","gaston","rachins hoffman","camberley"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/2c6f643e1806.webp"],
+            "tags": ["subaru natsuki","emilia","plum Risch"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/c4e37aa8a3b3.webp"],
+            "tags": ["subaru natsuki","emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/0982737efe37.webp"],
+            "tags": ["felt","rom","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/be53e5e232eb.webp", "https://cdn.imgchest.com/files/6c9fc9434ea8.webp"],
+            "tags": ["elsa granhiert"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/3c8910b1fb32.webp", "https://cdn.imgchest.com/files/fcbb4148065e.webp"],
+            "tags": ["emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/411eb0114c20.webp"],
+            "tags": ["felt","reinhard van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/bfd31dacad28.webp"],
+            "tags": ["emilia","subaru natsuki","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ca42a112d6e4.webp"],
+            "tags": ["rem","ram"]
+          }
+        ],
+        "capitulos": ["Prólogo: El exceso de calor del principio", "Capítulo 1: El fin del principio", "Capítulo 2: El conflicto tardío", "Capítulo 3: Fin y principio", "Capítulo 4:  Cuarto encanto en el tiempo", "Capítulo 5: Vivir en un mundo diferente desde cero", "Epílogo: La luna está mirando"]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "tipo": "novela_ligera",
+    "nombre": "Arco 2",
+    "titulo": "La Turbulenta Semana en la Mansión",
+    "imagenes": [
+      {
+        "src": "https://cdn.imgchest.com/files/15ac83d517f1.webp",
+        "tags": ["rem","ram","portada"]
+      },
+      {
+        "src": "https://cdn.imgchest.com/files/a7e0b5c956bc.webp",
+        "tags": ["beatrice","portada"]
+      }
+    ],
+    "volumenes": "Volúmenes 2 y 3",
+    "scans": [
+      {
+        "nombre": "Einherjar Project",
+        "link": "#"
+      }
+    ],
+    "volumenes_detalle": [
+      {
+        "volumen": "Volumen 2",
+        "driveId": "1auFfNHrob-zhf2sxjF8QQF8f-VUsFwvJ",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/27ac5e77a487.webp", "https://cdn.imgchest.com/files/9367a33c35dd.webp", "https://cdn.imgchest.com/files/eb96c6a2d0c9.webp", "https://cdn.imgchest.com/files/94c67f633377.webp", "https://cdn.imgchest.com/files/9ab345388745.webp", "https://cdn.imgchest.com/files/2675c3dc6a80.webp", "https://cdn.imgchest.com/files/69ce293ca03a.webp"],
+            "tags": ["rem","ram"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/03eaa39ebad1.webp"],
+            "tags": ["rem","ram","beatrice","roswaal L mathers","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/62a674bfe4a7.webp"],
+            "tags": ["subaru natsuki","ram"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ce72562a8c9b.webp"],
+            "tags": ["beatrice"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/a0db28afe2a6.webp", "https://cdn.imgchest.com/files/7d461811d1be.webp"],
+            "tags": ["rem","ram","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/2b0e817edeaa.webp"],
+            "tags": ["ram","roswaal L mathers"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/f111c482fd8b.webp", "https://cdn.imgchest.com/files/fa54e913f8ae.webp"],
+            "tags": ["rem","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/cac7caa8b236.webp"],
+            "tags": ["subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/de584b277454.webp"],
+            "tags": ["emilia","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/46e6c3b0ee9f.webp"],
+            "tags": ["puck","beatrice","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/d811a8e08df6.webp"],
+            "tags": ["rem","ram","diseño"]
+          }
+        ],
+        "capitulos": ["Prólogo: El principio de la redención", "Capítulo 1: Sentimientos de inseguridad", "Capítulo 2: La mañana de nuestra promesa aún está muy lejos", "Capítulo 3: El sonido de las cadenas", "Capítulo 4: Encuentro en el atardecer", "Capítulo 5: La mañana anticipada"]
+      },
+      {
+        "volumen": "Volumen 3",
+        "driveId": "1nxQtA_IRNuUiCWSHsu86tgmTHUdqynHp",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/34cef8b6e6e5.webp", "https://cdn.imgchest.com/files/c3904f932e9e.webp"],
+            "tags": ["beatrice"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/a518407135db.webp"],
+            "tags": ["beatrice","puck"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/20aceb17e390.webp"],
+            "tags": ["emilia","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/97391f2b8006.webp", "https://cdn.imgchest.com/files/dcf04cacca2d.webp", "https://cdn.imgchest.com/files/28405cfe0514.webp", "https://cdn.imgchest.com/files/dd3b8ab65d63.webp"],
+            "tags": ["rem"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/b0810d471d5c.webp"],
+            "tags": ["rem","ram","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/094adf82e0e1.webp"],
+            "tags": ["beatrice","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/39d0114a2305.webp"],
+            "tags": ["lucas","mild","subaru natsuki","petra leyte","meili portroute"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e2eec776d1a9.webp"],
+            "tags": ["emilia","subaru natsuki","rem"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e5bd1953b71e.webp"],
+            "tags": ["ram","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/47fdcac15a33.webp"],
+            "tags": ["wolgram","mabestia","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/c0e82f9b76e0.webp"],
+            "tags": ["emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/4fe1e1fe4d71.webp"],
+            "tags": ["emilia","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/b68259df4587.webp"],
+            "tags": ["roswaal L mathers","diseño"]
+          }
+        ],
+        "capitulos": ["Capítulo 1: El reinicio de Subaru Natsuki", "Capítulo 2: Lloré, lloré sin parar y dejé de llorar", "Capítulo 3: El significado del valor", "Capítulo 4: Métodos de un fanático demoníaco", "Capítulo 5: En todo", "Epílogo: La historia del futuro", "Intermisión: Conversación secreta bajo la luna"]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "tipo": "novela_ligera",
+    "nombre": "Arco 3",
+    "titulo": "Regreso a la Capital",
+    "imagenes": [
+      {"src": "https://cdn.imgchest.com/files/3e67841dfb2c.webp",
+        "tags": ["aldebaran","priscilla barielle","portada"]},
+
+      {"src": "https://cdn.imgchest.com/files/31346e6d66ef.webp",
+        "tags": ["crusch karsten", "felix argyle","portada"]},
+
+      {"src": "https://cdn.imgchest.com/files/0ee97d76bf15.webp",
+        "tags": ["anastasia hoshin","mimi pearlbaton","tivey pearlbaton","hetaro pearlbaton","portada"]},
+
+      {"src": "https://cdn.imgchest.com/files/8f7c02a7e33a.webp",
+        "tags": ["wilhelm van astrea","theresia van astrea","portada"]},
+
+      {"src": "https://cdn.imgchest.com/files/d46d2d5cc741.webp",
+        "tags": ["reinhard van astrea","felt","portada"]},
+
+      {"src": "https://cdn.imgchest.com/files/fc8114990048.webp",
+        "tags": ["emilia","portada"]}
+    ],
+
+    "volumenes": "Volúmenes 4, 5, 6, 7, 8 y 9",
+    "scans": [
+      {"nombre": "Einherjar Project",
+        "link": "#"},
+      {"nombre": "Romtraducciones",
+        "link": "#"}
+    ],
+    "volumenes_detalle": [
+      {
+        "volumen": "Volumen 4",
+        "driveId": "1rlH_WulXE38TAQwSoQXZ2SsygzsewNPq",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/c9d12613841e.webp"],
+            "tags": ["anastasia hoshin","aldebaran","priscilla barielle","priscilla barielle","julius juukulius","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/6fc234f933d8.webp"],
+            "tags": ["felix argyle","crusch karsten","wilhelm van astrea","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/b20e5952d8a2.webp"],
+            "tags": ["subaru natsuki","emilia","aldebaran","priscilla barielle"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/98b124c4ca1a.webp"],
+            "tags": ["rem","subaru natsuki","felix argyle","wilhelm van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e1b27c13e72e.webp"],
+            "tags": ["subaru natsuki","emilia","kadomon Risch","chamov"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/28a9efe8fe7b.webp"],
+            "tags": ["priscilla barielle","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/4cfb9ff88500.webp"],
+            "tags": ["subaru natsuki","aldebaran"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/cd0d03a280f8.webp"],
+            "tags": ["anastasia hoshin","emilia","crusch karsten","priscilla barielle","marcos gildark"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/521a3f9ea3c9.webp"],
+            "tags": ["flam remendis","felt","grassis remendis"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ac1b80fa0105.webp"],
+            "tags": ["felix argyle","crusch karsten","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e0cded510ea2.webp"],
+            "tags": ["emilia","puck"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/2eedf3821b0e.webp"],
+            "tags": ["julius juukulius","emilia","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/7a48b2e9fe35.webp"],
+            "tags": ["emilia","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/2c17cdf67c7e.webp"],
+            "tags": ["ram","beatrice"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/0c6b8ca4f2d2.webp"],
+            "tags": ["priscilla barielle"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/306bee9b7a2e.webp"],
+            "tags": ["aldebaran"]
+          }
+        ],
+        "capitulos": ["Prólogo: El tesoro del bufón","Capítulo 1: Regreso a la Capital Real","Capítulo 2: Protección Divina y reunión y promesa","Capítulo 3: Las personas en malos términos con los demás","Capítulo 4: Las candidatas y sus caballeros","Capítulo 5: El autoproclamado caballero, Subaru Natsuki",
+        "Epílogo: Las intenciones de los caballeros"]
+      },
+      {
+        "volumen": "Volumen 5",
+        "driveId": "1Ory5rLW2XCLVxAEHM-V0sclDryNnQpwd",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/679a89d61466.webp"],
+            "tags": ["rem","subaru natsuki","wilhelm van astrea","crusch karsten","felix argyle"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/7f18fa96ab69.webp"],
+            "tags": ["subaru natsuki","crusch karsten"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/3c75c2d3e9b7.webp","https://cdn.imgchest.com/files/2b1e4599bcb2.webp"],
+            "tags": ["rem"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/0c347302cb9c.webp"],
+            "tags": ["crusch karsten","anastasia hoshin","kadomon Risch","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/4aea1e10dc1b.webp"],
+            "tags": ["felix argyle","rem","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/caa3ff86c5d8.webp"],
+            "tags": ["wilhelm van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/32a90422681f.webp"],
+            "tags": ["subaru natsuki","otto suwen"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ed960ccfe873.webp","https://cdn.imgchest.com/files/892678d99e1a.webp","https://cdn.imgchest.com/files/bf03ca0f81ea.webp","https://cdn.imgchest.com/files/b6957216c197.webp"],
+            "tags": ["rem","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e0ff368f55e4.webp"],
+            "tags": ["subaru natsuki","petelgeuse romanee-conti"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ffa2d2010f7e.webp"],
+            "tags": ["emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/7e9d15105c05.webp"],
+            "tags": ["subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/af0b0b21d8e8.webp"],
+            "tags": ["otto suwen"]
+          }
+        ],
+        "capitulos": ["Prólogo: Su nombre es-", "Capítulo 1: Espíritu podrido","Capítulo 2: La situación en movimiento y la situación de Rem","Capítulo 3: Una enfermedad llamada desesperación","Capítulo 4: El exterior de la locura","Capítulo 5: Pereza"]
+      },
+      {
+        "volumen": "Volumen 6",
+        "driveId": "19N41eXwFVlrnhXXah5XRVzSqzd56cPWl",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/522afdd4951a.webp"],
+            "tags": ["rem","portada"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/dbbea428b71c.webp"],
+            "tags": ["anastasia hoshin","mimi pearlbaton","tivey pearlbaton","hetaro pearlbaton"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/eee333e74dae.webp"],
+            "tags": ["rem","subaru natsuki","aldebaran","schult"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/f101b873627e.webp"],
+            "tags": ["crusch karsten","felix argyle","wilhelm van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/f6a004e6e485.webp"],
+            "tags": ["priscilla barielle"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/10ac6350f88d.webp"],
+            "tags": ["anastasia hoshin","mimi pearlbaton","tivey pearlbaton","hetaro pearlbaton","Ricardo Welkin"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/2463fa4625ba.webp"],
+            "tags": ["emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/9a6bbf98de07.webp"],
+            "tags": ["subaru natsuki","rem","felix argyle","wilhelm van astrea","crusch karsten"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/6f707755b3c7.webp"],
+            "tags": ["priscilla barielle","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/d91ddfda9610.webp"],
+            "tags": ["mimi pearlbaton","subaru natsuki","anastasia hoshin"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/3b8972075514.webp"],
+            "tags": ["subaru natsuki","rem","ballena blanca","mabestia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/f73710fad392.webp"],
+            "tags": ["subaru natsuki","ram"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/11573c9133d4.webp"],
+            "tags": ["emilia","subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/91942c924e42.webp"],
+            "tags": ["beatrice"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ff92115ec78b.webp","https://cdn.imgchest.com/files/335188a82fbb.webp","https://cdn.imgchest.com/files/b19874199e62.webp"],
+            "tags": ["subaru natsuki","rem"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/820b302fc77a.webp"],
+            "tags": ["ram","rem"]
+          }
+        ],
+        "capitulos": ["Capítulo 1: Negociación joven","Capítulo 2: La codicia de un cerdo","Capítulo 3: La mandíbula de Hakugei","Capítulo 4: Indescriptible","Capítulo 5: Desde cero","Capítulo 6: Tarjetas distribuidas"]
+      },
+      {
+        "volumen": "Volumen 7",
+        "driveId": "12bGhJK8hXCSrBhcX40pAkMHreRLQJx5u",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/de3d9e060bb0.webp","https://cdn.imgchest.com/files/afd54ae2bd17.webp"],
+            "tags": ["theresia van astrea","wilhelm van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/8a1631ecdd1b.webp"],
+            "tags": ["wilhelm van astrea","felix argyle","crusch karsten","subaru natsuki","rem","Ricardo Welkin","mimi pearlbaton","hetaro pearlbaton"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/03e5e0da177a.webp"],
+            "tags": ["rem","subaru natsuki","patrasche","ballena blanca","mabestia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/f0f326c05d10.webp"],
+            "tags": ["wilhelm van astrea","theresia van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/9729cc8d734f.webp","https://cdn.imgchest.com/files/c2f8a1bb7060.webp"],
+            "tags": ["subaru natsuki","rem"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/c14ee2fff1e9.webp"],
+            "tags": ["crusch karsten"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/944780032352.webp"],
+            "tags": ["subaru natsuki","ballena blanca","mabestia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/9e0e47ed49ea.webp"],
+            "tags": ["subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/276aafd5954c.webp"],
+            "tags": ["subaru natsuki","patrasche","ballena blanca","mabestia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/a6828e41ccff.webp"],
+            "tags": ["wilhelm van astrea","ballena blanca","mabestia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/5ee9605ecf41.webp"],
+            "tags": ["wilhelm van astrea","felix argyle","crusch karsten","Ricardo Welkin","mimi pearlbaton","hetaro pearlbaton"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/0e7b2ef3eedb.webp"],
+            "tags": ["chamov","ballena blanca","mabestia","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/8aed07d0fca9.webp"],
+            "tags": ["subaru natsuki","wilhelm van astrea"]
+          }
+        ],
+        "capitulos": ["Capítulo 1: Tarjetas distribuidas", "Capítulo 2: La noche antes de la batalla decisiva", "Capítulo 3: La batalla contra Hakugei", "Capítulo 4: Una apuesta desafiando la desesperación", "Capítulo 5: Wilhelm van Astrea", "Capítulo 6: El camino a los territorios de Mathers"]
+      },
+      {
+        "volumen": "Volumen 8",
+        "driveId": "1TTBTqNupXHzA2KB2ufHBOUeMTNEncOZd",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/32f4e613812a.webp","https://cdn.imgchest.com/files/df688266b9da.webp"],
+            "tags": ["petelgeuse romanee-conti"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/76e8075a744e.webp"],
+            "tags": ["subaru natsuki","felix argyle","julius juukulius","Ricardo Welkin","mimi pearlbaton","tivey pearlbaton"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/a51b3278f597.webp"],
+            "tags": ["reinhard van astrea","felt","rom"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/475cbc819ec8.webp"],
+            "tags": ["petelgeuse romanee-conti","wilhelm van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e886c37f1e90.webp"],
+            "tags": ["mimi pearlbaton","tivey pearlbaton"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/238776424af7.webp"],
+            "tags": ["petelgeuse romanee-conti"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/f5f8eb7b492c.webp"],
+            "tags": ["ram"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/6beca101a40b.webp"],
+            "tags": ["julius juukulius"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/7d700c20b5ce.webp"],
+            "tags": ["felix argyle"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/947451892491.webp"],
+            "tags": ["mabestia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/956535ddac90.webp"],
+            "tags": ["emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/ec44957eb5e8.webp"],
+            "tags": ["subaru natsuki","petelgeuse romanee-conti"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/7a226b462000.webp"],
+            "tags": ["rem","beatrice"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/b5ce3fbc43b3.webp"],
+            "tags": ["felt","reinhard van astrea"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/5cf57f140914.webp"],
+            "tags": ["emilia","portada"]
+          }
+        ],
+        "capitulos": ["Capítulo 1: Un destello de pereza","Capítulo 2: ... ¡Lucha!","Capítulo 3: El significado del retorno","Capítulo 4: Malvada pereza","Capítulo 5: La ejecución de un contrato"]
+      },
+      {
+        "volumen": "Volumen 9",
+        "driveId": "1EQHOHriMWowGiSrMf4dAKnTrjhFiDBPL",
+        "imagenes": [
+          {
+            "src": ["https://cdn.imgchest.com/files/002142274541.webp"],
+            "tags": ["julius juukulius","subaru natsuki","petelgeuse romanee-conti"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/49e373c22443.webp"],
+            "tags": ["subaru natsuki","emilia","petra leyte","lucas","mild"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/69abf5da7b09.webp"],
+            "tags": ["rem","subaru natsuki","rigel natsuki","spica natsuki","chamov"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/40dace7f698f.webp"],
+            "tags": ["petra leyte","lucas","mild"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/022cfb363ed3.webp"],
+            "tags": ["subaru natsuki","mild","petra leyte","milde arlam","rasphum"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/0468a80be5f3.webp"],
+            "tags": ["otto suwen"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/d867535b9357.webp"],
+            "tags": ["subaru natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/a95ff482bc39.webp"],
+            "tags": ["petelgeuse romanee-conti"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/7aed4d399951.webp"],
+            "tags": ["subaru natsuki","emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/e089e42048af.webp"],
+            "tags": ["rem","spica natsuki"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/aa3db7cf317b.webp"],
+            "tags": ["regulus corneas","Ley Batenkaitos"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/6f22bc2fd315.webp"],
+            "tags": ["crusch karsten","felix argyle"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/6f4c5920de5b.webp"],
+            "tags": ["rem","subaru natsuki","emilia"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/8a11f6d734a3.webp"],
+            "tags": ["rem","subaru natsuki","spica natsuki","rigel natsuki","diseño"]
+          },
+          {
+            "src": ["https://cdn.imgchest.com/files/1daff51abf01.webp"],
+            "tags": ["rem","emilia"]
+          }
+
+        ],
+        "capitulos": ["Prólogo: Re:Inicio","Capítulo 1: Un evangelio conocido como el calor","Capítulo 2: El detrás de escenas de los preparativos","Capítulo 3: El autoproclamado caballero y el más valioso caballero","Capítulo 4: El fin de la pereza","Capítulo 5: De eso trata esta historia","Interludio: Un momento en la carroza de dragón","Fragmento: Natsuki Rem","Interludio: Comamos","Capítulo 6: Votos respectivos"]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "tipo": "novela_ligera",
+    "nombre": "Arco 4",
+    "titulo": "Contrato Eterno",
+    "imagenes": [
+      {
+        "src": "https://cdn.imgchest.com/files/56395bb343f2.webp",
+        "tags": ["echidna","portada"]
+      },
+      {
+        "src": "https://cdn.imgchest.com/files/64d9560e91c3.webp",
+        "tags": ["petra leyte","Frederica Baumann","portada"]
+      },
+      {
+        "src": "https://cdn.imgchest.com/files/5bbf23cb58ae.webp",
+        "tags": ["meili portroute","elsa granhiert","portada"]
+      },
+      {
+        "src": "https://cdn.imgchest.com/files/890d705d51c9.webp",
+        "tags": ["otto suwen","garfiel tinsel","portada"]
+      },
+      {
+        "src": "https://cdn.imgchest.com/files/7d1f4d74aac1.webp",
+        "tags": ["petelgeuse romanee-conti","emilia","fortuna","sirius","portada"]
+      },
+      {
+        "src": "https://cdn.imgchest.com/files/b663de00653f.webp",
+        "tags": ["beatrice","portada"]
+      }
+    ],
+    "volumenes": "Volúmenes 10, 11, 12, 13, 14 y 15",
+    "scans": [
+      {
+        "nombre": "Einherjar Project",
+        "link": "#"
+      }
+    ],
+    "volumenes_detalle": [
+      {
+        "volumen": "Volumen 10",
+        "driveId": "",
+        "imagenes": [
+          {
+            "src": [""],
+            "tags": [""]
+          },
+          {
+            "src": [""],
+            "tags": [""]}
+          ],
+          "capitulos": [""]
+        },
+        {
+        "volumen": "Volumen 11",
+        "driveId": "",
+        "imagenes": [
+          {
+            "src": [""],
+            "tags": [""]
+          },
+          {
+            "src": [""],
+            "tags": [""]}
+          ],
+          "capitulos": [""]
+        },
+        {
+        "volumen": "Volumen 12",
+        "driveId": "",
+        "imagenes": [
+          {
+            "src": [""],
+            "tags": [""]
+          },
+          {
+            "src": [""],
+            "tags": [""]}
+          ],
+          "capitulos": [""]
+        },
+        {
+        "volumen": "Volumen 13",
+        "driveId": "",
+        "imagenes": [
+          {
+            "src": [""],
+            "tags": [""]
+          },
+          {
+            "src": [""],
+            "tags": [""]}
+          ],
+          "capitulos": [""]
+        },
+        {
+        "volumen": "Volumen 14",
+        "driveId": "",
+        "imagenes": [
+          {
+            "src": [""],
+            "tags": [""]
+          },
+          {
+            "src": [""],
+            "tags": [""]}
+          ],
+          "capitulos": [""]
+        },
+        {
+        "volumen": "Volumen 15",
+        "driveId": "",
+        "imagenes": [
+          {
+            "src": [""],
+            "tags": [""]
+          },
+          {
+            "src": [""],
+            "tags": [""]}
+          ],
+          "capitulos": [""]
+        }
+        ]
+      }
+]

@@ -1,0 +1,9 @@
+---
+import Glass from "../ui/Glass.astro";
+interface Props { titulo: string; datos: [string, string][] }
+const { titulo, datos } = Astro.props;
+---
+<Glass class="p-6">
+  <h2 class="mb-3 text-2xl text-primary">{titulo}</h2>
+  {datos.map(([clave, valor]) => <p class="mb-2"><strong>{clave}:</strong> {valor}</p>)}
+</Glass>

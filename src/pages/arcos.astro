@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+import Glass from "../components/ui/Glass.astro";
+import { arcosNarrativos } from "../data/arcos-narrativos";
+---
+<Base titulo="Arcos - Re:Zero" hero="Arcos Narrativos">
+  <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+    {arcosNarrativos.map((a) => (
+      <Glass class="min-h-60 p-6 hover:-translate-y-2">
+        <h2 class="mb-2 text-2xl text-primary">{a.arco}</h2>
+        <h3 class="mb-3 text-xl font-bold">{a.titulo}</h3>
+        <p class="mb-3">{a.resumen}</p>
+        <span class="rounded-md bg-cyan-400 px-2 py-1 text-xs font-bold text-black">Capítulos {a.capitulos}</span>
+      </Glass>
+    ))}
+  </div>
+</Base>

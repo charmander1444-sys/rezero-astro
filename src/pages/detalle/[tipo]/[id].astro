@@ -1,0 +1,27 @@
+---
+import Base from "../../../layouts/Base.astro";
+import Glass from "../../../components/ui/Glass.astro";
+import Lightbox from "../../../components/ui/Lightbox.astro";
+import Lector from "../../../components/detalle/Lector.astro";
+import GaleriaArco from "../../../components/detalle/GaleriaArco.astro";
+import { colecciones, urls } from "../../../lib/content";
+import type { Arco } from "../../../types/content";
+
+export function getStaticPaths() {
+  return Object.values(colecciones).flat().map((arco) => ({ params: { tipo: arco.tipo, id: String(arco.id) }, props: { arco } }));
+}
+const { arco } = Astro.props as { arco: Arco };
+---
+<Base titulo={`${arco.nombre} - Re:Zero`}>
+  <Glass class="mb-10 grid overflow-hidden md:grid-cols-3">
+    <img src={urls(arco.imagenes)[0]} alt={arco.nombre} class="size-full object-cover" />
+    <div class="p-6 md:col-span-2">
+      <h1 class="text-3xl text-primary">{arco.nombre}</h1>
+      <p class="my-2 text-xl">{arco.titulo}</p>
+      <p><strong>Volúmenes:</strong> {arco.volumenes || "-"}</p>
+    </div>
+  </Glass>
+  <Lector arco={arco} />
+  <GaleriaArco arco={arco} />
+  <Lightbox />
+</Base>

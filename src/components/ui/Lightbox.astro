@@ -1,0 +1,15 @@
+<dialog id="visor" class="m-0 size-full max-h-none max-w-none cursor-zoom-out bg-black/95 p-0 open:grid open:place-items-center">
+  <span class="fixed top-4 right-7 text-4xl text-white">&times;</span>
+  <img alt="Imagen ampliada" class="max-h-[85vh] max-w-[90%] rounded-lg border-2 border-primary object-contain" />
+</dialog>
+<script>
+  const visor = document.querySelector<HTMLDialogElement>("#visor")!;
+  const imagen = visor.querySelector("img")!;
+  document.addEventListener("click", (e) => {
+    const origen = (e.target as Element).closest<HTMLElement>("[data-ver]");
+    if (!origen) return;
+    imagen.src = origen.dataset.ver!;
+    visor.showModal();
+  });
+  visor.addEventListener("click", () => visor.close());
+</script>

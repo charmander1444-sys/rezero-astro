@@ -1,0 +1,36 @@
+---
+import Base from "../layouts/Base.astro";
+import Buscador from "../components/ui/Buscador.astro";
+import DatosJson from "../components/ui/DatosJson.astro";
+import Lightbox from "../components/ui/Lightbox.astro";
+import Miniatura from "../components/ui/Miniatura.astro";
+import { listarGaleria } from "../lib/content";
+---
+<Base titulo="Galería - Re:Zero" hero="Galería de Re:Zero">
+  <Buscador placeholder="Buscar por arco, volumen, personaje..." />
+  <div id="galeria" class="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4"></div>
+  <nav id="paginas" class="mt-6 flex flex-wrap justify-center"></nav>
+  <template id="tarjeta"><Miniatura /></template>
+  <Lightbox />
+  <DatosJson id="datos" datos={listarGaleria()} />
+</Base>
+<script>
+  import { leerDatos, listado } from "../scripts/listado";
+  type Foto = { src: string; alt: string; busqueda: string };
+  const plantilla = document.querySelector<HTMLTemplateElement>("#tarjeta")!.content.firstElementChild!;
+
+  listado<Foto>({
+    items: leerDatos("datos"),
+    porPagina: 20,
+    buscador: document.querySelector("#buscador")!,
+    destino: document.querySelector("#galeria")!,
+    nav: document.querySelector("#paginas")!,
+    coincide: (busqueda, texto) => texto.split(/\s+/).every((p) => busqueda.includes(p)),
+    render: ({ src, alt }) => {
+      const tarjeta = plantilla.cloneNode(true) as HTMLElement;
+      tarjeta.dataset.ver = src;
+      Object.assign(tarjeta.querySelector("img")!, { src, alt });
+      return tarjeta;
+    },
+  });
+</script>

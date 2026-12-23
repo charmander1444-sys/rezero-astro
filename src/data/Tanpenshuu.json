@@ -1,0 +1,329 @@
+[
+    {
+        "id": 1,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 1",
+        "titulo": "Tanpenshuu Volumen 1",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/61b61ed7f3e1.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Nexudus",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 1",
+                "driveId": "1Ai1aEp5wGo394GOmL4AixhsCpePTt_6M",
+                "imagenes": [
+                    {
+                        "src": ["https://cdn.imgchest.com/files/239ae0676a2e.webp"],
+                        "tags": [
+                            "emilia",
+                            "rem","beatrice","subaru natsuki","liliana masquerade"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "Un Cuento Heroico a Partir de Cero", "Emilia in Wonderland","¡Viva la Princesa del Sol!","El día libre de Rem"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 2",
+        "titulo": "Tanpenshuu Volumen 2",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/c7d842d6e277.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Gergod Serenno",
+                "link": "#"
+            },
+            {
+                "nombre": "Leonardo Romero",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 2",
+                "driveId": "1bgIHnHnQRZ_tn4WVZLq6avtggZy",
+                "imagenes": [
+                    {
+                        "src": [
+                            ""
+                        ],
+                        "tags": [
+                            "Portada"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "Una cancion de amor para EMT","Ram manda","Operacion Kokkuri","La reacia promesa de Beatrice la bibliotecaria","A algunos les gusta el frio","Panico de alcohol"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 3",
+        "titulo": "Tanpenshuu Volumen 3",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/dcf75e8db07b.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Dorian Bastidas",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 3",
+                "driveId": "1lnYrI94nq7Wv8QM_T9eduOMKf3PzYVNR",
+                "imagenes": [
+                    {
+                        "src": [
+                            ""
+                        ],
+                        "tags": [
+                            "Portada"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "Mi bella y mala Dama","El mundo que vio Petra","Un dia muy feliz para Rem","La chica de kararagi conoce a los gatos","La luz del sol sobre el agua"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 4",
+        "titulo": "Tanpenshuu Volumen 4",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/e266f76515ed.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Evil Eye Translations",
+                "link": "#"
+            },
+            {
+                "nombre": "Erifuru",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 4",
+                "driveId": "1b6UU5Cp-o0MWKUOZpPZ3FLaKhhHpRwrw",
+                "imagenes": [
+                    {
+                        "src": [
+                            ""
+                        ],
+                        "tags": [
+                            "Portada"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "La vida de Felt en la seleccion Real desde Cero","La vida en la seleccion Real desde Cero : El leon dorado y el Santo de la espada","Orgullo, Prejuicio y Zombis","El agridulce registro de ventas de Otto"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 5",
+        "titulo": "Tanpenshuu Volumen 5",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/2eeff8eee808.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Espina22",
+                "link": "#"
+            },
+            {
+                "nombre": "Recuerdos de Beako",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 5",
+                "driveId": "1unGmkpfsSqj2lOum5_rfT2UGrbinlqkH",
+                "imagenes": [
+                    {
+                        "src": [
+                            ""
+                        ],
+                        "tags": [
+                            "Portada"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "Precuela de la Seleccion Real: El sucesor de Blue","Chica kararagi y ojo de gato", "Los tres idiotas se pusieron en accion: episodio de la Araña de tierra"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 6",
+        "titulo": "Tanpenshuu Volumen 6",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/38c273607a4b.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Evil Eye Translations",
+                "link": "#"
+            },
+            {
+                "nombre": "Dorian Bastidas",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 6",
+                "driveId": "1z6qi-5OFQKzhPV3cy15c_wLsTrSIZwsE",
+                "imagenes": [
+                    {
+                        "src": [
+                            ""
+                        ],
+                        "tags": [
+                            "Portada"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "Las hermanas onis de la aldea oculta - EX: Un dia de bendiciones","Los tres idiotas se pusieron en accion: episodio de la estatua maldita de la Diosa","Despues de la fiesta de te de la bruja: Los requisitos para ser una bruja"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 7",
+        "titulo": "Tanpenshuu Volumen 7",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/1534fa2e376d.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Dorian Bastidas",
+                "link": "#"
+            },
+            {
+                "nombre": "Evil Eye Translations",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 7",
+                "driveId": "1y3DQhbGklNDomErw4Z1Mp0tWSOh3yQXs",
+                "imagenes": [
+                    {
+                        "src": [
+                            ""
+                        ],
+                        "tags": [
+                            "Portada"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "Documentos de Lugunica","Identidad de la espada","La liga Scarlata"
+                ]
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "tipo": "tanpenshuu",
+        "nombre": "Tanpenshuu Volumen 8",
+        "titulo": "Tanpenshuu Volumen 8",
+        "imagenes": [
+            {
+                "src": [
+                    "https://cdn.imgchest.com/files/cc0170421ab8.webp"
+                ]
+            }
+        ],
+        "scans": [
+            {
+                "nombre": "Evil Eye Translations",
+                "link": "#"
+            },
+            {
+                "nombre": "Dorian Bastidas",
+                "link": "#"
+            }
+        ],
+        "volumenes_detalle": [
+            {
+                "volumen": "Volumen 8",
+                "driveId": "1olyvM633GeDtMHNRQOqL15qO-QxeFU1h/",
+                "imagenes": [
+                    {
+                        "src": [
+                            ""
+                        ],
+                        "tags": [
+                            "Portada"
+                        ]
+                    }
+                ],
+                "capitulos": [
+                    "Quedate a mi lado Pleyades","Quedate a mi lado Pleyades: El regreso del hijo prodigo","Quedate a mi lado Pleyades: Las varoniles negociaciones de Petra","Quedate a mi lado Pleyades: La novia de sangre de Frederica", "Historia de Poltergeist", "Justia muy, muy dura"
+                ]
+            }
+        ]
+    }
+]

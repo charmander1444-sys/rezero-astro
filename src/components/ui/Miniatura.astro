@@ -1,0 +1,8 @@
+---
+interface Props { src?: string; alt?: string }
+const { src, alt = "Ilustración" } = Astro.props;
+---
+<button type="button" data-ver={src} class="group relative aspect-[2/3] w-full cursor-pointer overflow-hidden rounded-xl bg-black shadow-lg transition hover:-translate-y-1">
+  <img src={src} alt={alt} loading="lazy" decoding="async" class="size-full object-cover transition duration-500 group-hover:scale-105" />
+  <span class="pointer-events-none absolute inset-0 grid place-items-center bg-black/65 font-bold text-primary opacity-0 transition group-hover:opacity-100">VER IMAGEN</span>
+</button>
